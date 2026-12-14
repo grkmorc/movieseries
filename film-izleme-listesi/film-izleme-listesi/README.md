@@ -2,7 +2,7 @@
 
 İzlemek istediğin, şu an izlediğin ve bitirdiğin film ve dizileri takip edebileceğin bir web uygulaması. Film ve diziler TMDB API ile aranır, posterleri otomatik gelir. Liste tarayıcının LocalStorage'ında saklanır, yani sayfa yenilense de kaybolmaz.
 
-🔗 Canlı demo: https://filmizlemesitesi.netlify.app/
+🔗 **Canlı demo**: https://filmizlemesitesi.netlify.app/
 
 ![Ekran görüntüsü](./screenshot.png)
 
@@ -79,7 +79,8 @@ Bu projede yapay zeka asistanı olarak **Claude** kullanıldı.
 | Hata ayıklama | Node.js kurulu olmadığı için npm tanınmadı, kurup terminali yeniden açarak çözdüm. PowerShell script izni hatasını cmd'ye geçerek aştım. Netlify, iç içe klasör yüzünden package.json'ı bulamadı; Base directory ayarıyla düzelttim. |
 | Dokümantasyon | README taslağı yapay zeka ile hazırlandı, sonra düzenlendi. |
 
-**Öğrendiklerim:** - API anahtarlarını `.env` dosyasında tutmayı ve GitHub'a yüklememeyi öğrendim. Anahtarı yanlışlıkla yükleyince repoyu silip anahtarı yenilemem gerektiğini deneyimledim.
+**Öğrendiklerim:** 
+- API anahtarlarını `.env` dosyasında tutmayı ve GitHub'a yüklememeyi öğrendim. Anahtarı yanlışlıkla yükleyince repoyu silip anahtarı yenilemem gerektiğini deneyimledim.
 - Vite projesinin Netlify'da nasıl build alındığını, Base directory ve environment variable ayarlarının ne işe yaradığını öğrendim.
 
 ## Notlar
