@@ -30,15 +30,15 @@
 
 ```bash
 # 1. Depoyu klonla
-git clone https://github.com/KULLANICI-ADIN/film-izleme-listesi.git
-cd film-izleme-listesi
+git clone https://github.com/grkmorc/movieseries.git
+cd movieseries/film-izleme-listesi/film-izleme-listesi
 
 # 2. Paketleri yükle
 npm install
 
 # 3. .env dosyasını oluştur
-cp .env.example .env
-# .env dosyasını açıp kendi TMDB API anahtarını yaz
+# Proje klasöründe .env dosyası oluşturup içine şunu yaz:
+# VITE_TMDB_API_KEY=senin_anahtarin
 
 # 4. Geliştirme sunucusunu başlat
 npm run dev
@@ -76,10 +76,11 @@ Bu projede yapay zeka asistanı olarak **Claude** kullanıldı.
 | Kurulum | Vite + React + Tailwind kurulumu ve `.env` ile API anahtarı yönetimi. |
 | Bileşen üretimi | Arama, sonuç listesi, kart ve puanlama bileşenlerinin ilk sürümleri üretildi. |
 | LocalStorage | `useLocalStorage` özel hook'u yazıldı ve nasıl çalıştığı açıklandı. |
-| Hata ayıklama | <!-- Kendi yaşadığın bir hatayı yaz, ör: "API 401 hatası verdi, anahtarın .env'de yanlış yazıldığı fark edildi." --> |
+| Hata ayıklama | Node.js kurulu olmadığı için npm tanınmadı, kurup terminali yeniden açarak çözdüm. PowerShell script izni hatasını cmd'ye geçerek aştım. Netlify, iç içe klasör yüzünden package.json'ı bulamadı; Base directory ayarıyla düzelttim. |
 | Dokümantasyon | README taslağı yapay zeka ile hazırlandı, sonra düzenlendi. |
 
-**Öğrendiklerim:** <!-- Kendi cümlelerinle 2-3 madde yaz, ör: useEffect ile LocalStorage senkronizasyonu, fetch + async/await, ortam değişkenleri. -->
+**Öğrendiklerim:** - API anahtarlarını `.env` dosyasında tutmayı ve GitHub'a yüklememeyi öğrendim. Anahtarı yanlışlıkla yükleyince repoyu silip anahtarı yenilemem gerektiğini deneyimledim.
+- Vite projesinin Netlify'da nasıl build alındığını, Base directory ve environment variable ayarlarının ne işe yaradığını öğrendim.
 
 ## Notlar
 
