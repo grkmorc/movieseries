@@ -2,7 +2,7 @@
 
 İzlemek istediğin, şu an izlediğin ve bitirdiğin film ve dizileri takip edebileceğin bir web uygulaması. Film ve diziler TMDB API ile aranır, posterleri otomatik gelir. Liste tarayıcının LocalStorage'ında saklanır, yani sayfa yenilense de kaybolmaz.
 
-🔗 **Canlı demo:** https://SITE-ADIN.netlify.app
+🔗 Canlı demo: https://filmizlemesitesi.netlify.app/
 
 ![Ekran görüntüsü](./screenshot.png)
 
